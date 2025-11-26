@@ -1,0 +1,5 @@
+{
+  "name": "ArtPrompt Pro",
+  "description": "An advanced AI prompt generator for art professionals. Convert images to prompts or expand simple text concepts into detailed prompts, optimized for Flux, Midjourney, Jimeng, and Qwen.",
+  "requestFramePermissions": []
+}
